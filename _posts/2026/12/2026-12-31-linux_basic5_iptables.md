@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [linux]
-title: "linux Ⅴ：iptables"
+title: "linux Ⅴ：iptables& dos"
 author: wsxk
 date: 2026-12-31
 comments: true
@@ -9,6 +9,7 @@ comments: true
 
 - [1. linux 网络报文数据流图](#1-linux-网络报文数据流图)
   - [1.1 iptables](#11-iptables)
+- [2. dos](#2-dos)
 
 
 
@@ -44,6 +45,8 @@ iptables -I INPUT 1 -p tcp --dport 31337 -j DROP
 -j DROP 执行丢弃操作
 总结，即在收到tcp协议，目的端口为31337的报文时，丢弃。
 ```
+
+# 2. dos<br>
 
 
 
