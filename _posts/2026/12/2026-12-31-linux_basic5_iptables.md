@@ -1,7 +1,7 @@
 ---
 layout: post
 tags: [linux]
-title: "linux Ⅴ：iptables& dos"
+title: "linux Ⅴ：iptables& dos & mitm"
 author: wsxk
 date: 2026-12-31
 comments: true
