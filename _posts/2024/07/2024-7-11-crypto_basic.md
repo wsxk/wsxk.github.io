@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cryptography"
+title: "Cryptography Ⅰ：basic"
 tags: [crypto]
 date: 2024-7-11
 author: wsxk
